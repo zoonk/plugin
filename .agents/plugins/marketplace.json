@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "displayName": "Zoonk"
+  },
+  "name": "zoonk",
+  "plugins": [
+    {
+      "category": "Productivity",
+      "name": "zoonk",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./",
+        "source": "local"
+      }
+    }
+  ]
+}

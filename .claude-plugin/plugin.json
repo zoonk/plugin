@@ -1,0 +1,20 @@
+{
+  "author": {
+    "name": "Zoonk",
+    "url": "https://zoonk.com"
+  },
+  "description": "Run a company's Zoonk learning page. See what its customers struggle with, write courses and lessons, and suggest changes a person approves.",
+  "displayName": "Zoonk",
+  "homepage": "https://brands.zoonk.com",
+  "license": "MIT",
+  "mcpServers": {
+    "zoonk": {
+      "type": "http",
+      "url": "https://api.zoonk.com/mcp"
+    }
+  },
+  "name": "zoonk",
+  "privacyPolicyUrl": "https://zoonk.com/privacy",
+  "repository": "https://github.com/zoonk/plugin",
+  "version": "1.0.0"
+}

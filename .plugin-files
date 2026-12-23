@@ -1,0 +1,13 @@
+.agents/plugins/marketplace.json
+.antigravity-plugin/plugin.json
+.claude-plugin/marketplace.json
+.claude-plugin/plugin.json
+.mcp.json
+.plugin-files
+LICENSE
+README.md
+assets/logo.svg
+mcp.json
+mcp_config.json
+plugin.json
+skills/zoonk-brands/SKILL.md

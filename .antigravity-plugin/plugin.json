@@ -1,0 +1,15 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "author": {
+    "name": "Zoonk",
+    "url": "https://zoonk.com"
+  },
+  "description": "Run a company's Zoonk learning page. See what its customers struggle with, write courses and lessons, and suggest changes a person approves.",
+  "displayName": "Zoonk",
+  "logo": "assets/logo.svg",
+  "name": "zoonk",
+  "suggestedPrompts": [
+    "What did customers struggle with this week?"
+  ],
+  "version": "1.0.0"
+}

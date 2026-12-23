@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Zoonk",
+    "url": "https://zoonk.com"
+  },
+  "description": "Run a company's Zoonk learning page. See what its customers struggle with, write courses and lessons, and suggest changes a person approves.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "displayName": "Zoonk",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  },
+  "homepage": "https://brands.zoonk.com",
+  "license": "MIT",
+  "name": "zoonk",
+  "repository": "https://github.com/zoonk/plugin",
+  "version": "1.0.0"
+}

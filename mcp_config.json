@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "zoonk": {
+      "serverUrl": "https://api.zoonk.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "zoonk": {
+      "oauth": {
+        "clientId": "zoonk-grok"
+      },
+      "type": "http",
+      "url": "https://api.zoonk.com/mcp"
+    }
+  }
+}
